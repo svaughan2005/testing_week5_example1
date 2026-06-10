@@ -15,18 +15,18 @@
 //               1 = original size, 2 = double, 3 = triple
 // ------------------------------------------------------------
 const SPRITE = {
-  frameWidth:  75,  // width of one frame  (300px / 4 frames)
-  frameHeight: 150, // height of one frame (600px / 4 rows)
-  numFrames:   4,   // frames per row
-  animSpeed:   20,  // draw() frames per sprite frame (higher = slower)
+  frameWidth:  120,  // width of one frame  (300px / 4 frames)
+  frameHeight: 216, // height of one frame (600px / 4 rows)
+  numFrames:   8,   // frames per row
+  animSpeed:   5,  // draw() frames per sprite frame (higher = slower)
   scale:       0.5, // draw at half original size
 
   // Row index for each direction
   // Change these if your sheet has a different row order
   rows: {
     down:  0,
-    up:    1,
-    right: 2,
+    up:    2,
+    right: 1,
     left:  3,
   },
 
@@ -35,10 +35,10 @@ const SPRITE = {
   // Positive y moves the source window down into the sheet
   // Try values like 5, 10, 15 to line up your frames
   offsets: {
-    down:  { x: 0, y: 0  },
+    down:  { x: -15, y: 0  },
     up:    { x: 0, y: 0  },
-    right: { x: 0, y: 10 },
-    left:  { x: 0, y: 20 },
+    right: { x: 15, y: 10 },
+    left:  { x: 20, y: 20 },
   },
 };
 
@@ -69,7 +69,8 @@ let characterSheet; // the loaded sprite sheet image
 // ============================================================
 function preload() {
   // loadImage() loads the sprite sheet before setup() runs
-  characterSheet = loadImage("assets/images/walking.png");
+ // characterSheet = loadImage("assets/images/walking.png");
+  characterSheet = loadImage("assets/images/yosh_sprite_sheet.png");
 }
 
 // ============================================================
