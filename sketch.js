@@ -15,8 +15,8 @@
 //               1 = original size, 2 = double, 3 = triple
 // ------------------------------------------------------------
 const SPRITE = {
-  frameWidth:  120,  // width of one frame  (300px / 4 frames)
-  frameHeight: 216, // height of one frame (600px / 4 rows)
+  frameWidth:  240,  // width of one frame  (300px / 4 frames)
+  frameHeight: 270, // height of one frame (600px / 4 rows)
   numFrames:   8,   // frames per row
   animSpeed:   5,  // draw() frames per sprite frame (higher = slower)
   scale:       0.5, // draw at half original size
@@ -70,7 +70,7 @@ let characterSheet; // the loaded sprite sheet image
 function preload() {
   // loadImage() loads the sprite sheet before setup() runs
  // characterSheet = loadImage("assets/images/walking.png");
-  characterSheet = loadImage("assets/images/yosh_sprite_sheet.png");
+  characterSheet = loadImage("assets/images/redone_sprite.png");
 }
 
 // ============================================================
